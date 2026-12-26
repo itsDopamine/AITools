@@ -1,0 +1,57 @@
+---
+description: 生成 Git 提交消息时遵循的格式、gitmoji、字段与语言规范
+globs: "**/*"
+alwaysApply: false
+---
+
+# 提交消息生成规则
+
+请遵循以下格式生成提交消息：
+
+**格式要求**
+
+```
+<type>(<scope>): <gitmoji> <subject>
+
+<body>
+
+<footer>
+```
+
+**字段说明**
+
+- `gitmoji` 根据提交添加一个合适的gitmoji (如 ✨🐛📝)
+- `type`：提交类型（必填）
+  - feat: 新功能
+  - fix: Bug修复
+  - docs: 文档变更
+  - style: 代码格式
+  - refactor: 重构
+  - test: 测试代码
+  - chore: 构建/依赖变更
+- `scope`：影响范围（可选）
+- `subject`：简短描述（50字符内，英文小写开头）
+- `body`：详细说明（可选，换行分隔）
+- `footer`：关联issue或BREAKING CHANGE（可选）
+
+**语言要求**
+
+- 使用中文生成消息
+- 动词使用过去式（如 fixed, added）
+
+**示例**
+
+```
+feat(auth): add oauth2 login support
+
+- Implement Google OAuth2 integration
+- Add login page UI components
+
+chore(repo): 🚚 将 tutor 迁移至 agents 并新增规则
+
+- 将 tutor 从 skills/ 迁移至 agents/
+- 新增 rules/commit.mdc
+
+
+Closes #123
+```
